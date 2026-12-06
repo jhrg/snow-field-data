@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or data, please cite it as below. The software is
+  licensed under the BSD 3-Clause License (LICENSE). Use of the data requires
+  contacting the data owner first and acknowledging the data; see
+  DATA_LICENSE.
+title: "snow-field-data: snow-cover durations from buried ground-temperature loggers"
+type: software
+authors:
+  - family-names: Gallagher
+    given-names: James
+    email: jgallagher@opendap.org
+  # TODO: replace with the data owner's name (and affiliation, if wanted).
+  - family-names: "[DATA OWNER FAMILY NAME]"
+    given-names: "[DATA OWNER GIVEN NAME]"
+    email: mapple@mtech.edu
+repository-code: "https://github.com/jhrg/snow-field-data"
+license: BSD-3-Clause
+abstract: >-
+  snow_cover.py estimates how long snow covers the ground at an alpine
+  snow-field site, and how long the ground is exposed, from daily
+  maximum, minimum and average temperatures recorded by HOBO loggers
+  buried about 6 cm below the surface. The repository also holds the
+  logger records (2024-2026) used to develop it.
+keywords:
+  - snow cover
+  - ground temperature
+  - alpine
+  - snow field
+  - HOBO data logger
+  - snowmelt

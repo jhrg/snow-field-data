@@ -1,0 +1,65 @@
+DATA USE TERMS
+snow-field-data: alpine snow-field ground-temperature records
+
+DRAFT. Review before publishing. Replace every "[DATA OWNER NAME]".
+
+Copyright (c) 2024-2026 [DATA OWNER NAME]. All rights reserved, except as
+granted below.
+
+1. What these terms cover
+
+   "The Data" means the temperature records in the Hobo_data_* directories of
+   this repository, any data files added to the repository later, and any
+   files derived from them (for example, the *_daily_coverage.csv files made
+   by snow_cover.py). "The Data Owner" means [DATA OWNER NAME], who can be
+   contacted at mapple@mtech.edu.
+
+   The software in this repository (snow_cover.py) is not covered by these
+   terms. It is licensed separately under the BSD 3-Clause License; see
+   LICENSE.
+
+2. Permission
+
+   You may download, analyse and use the Data, and publish results derived
+   from it, only if you meet all of the conditions in section 3. These terms
+   do not limit the rights of other GitHub users to view and fork this
+   repository under GitHub's Terms of Service.
+
+3. Conditions
+
+   a. Contact the Data Owner first. Before you use the Data for any purpose
+      other than viewing it, email the Data Owner at mapple@mtech.edu. Give
+      your name, your affiliation and a short description of how you intend
+      to use the Data.
+
+   b. Acknowledge the Data. Any publication, presentation, report, thesis,
+      product or dataset that uses the Data, or results derived from it,
+      must cite it. Use the citation in CITATION.cff, or:
+
+        [DATA OWNER NAME]. Alpine snow-field ground-temperature records,
+        2024-2026. https://github.com/jhrg/snow-field-data
+
+   c. Keep these terms with the Data. Any copy of the Data, in whole or in
+      substantial part, must include this file unchanged.
+
+   d. Ask before redistributing. Do not deposit the Data, in whole or in
+      substantial part, in another repository, archive or data service, or
+      sell it, without the Data Owner's written permission. Forking this
+      repository on GitHub is permitted.
+
+4. No warranty
+
+   The Data is provided "as is", without warranty of any kind, express or
+   implied, including warranties of accuracy, completeness, merchantability
+   or fitness for a particular purpose. The Data Owner is not liable for any
+   claim, damages or other liability arising from the use of the Data.
+
+5. Ending permission
+
+   If you do not meet these conditions, your permission to use the Data ends
+   automatically. The Data Owner may restore it in writing.
+
+6. Other permissions
+
+   For any use these terms do not allow, contact the Data Owner at
+   mapple@mtech.edu.

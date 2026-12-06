@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: BSD-3-Clause
+# Copyright (c) 2026 James Gallagher
 """
 snow_cover.py - estimate snow-covered and snow-free (exposed) periods from
 HOBO daily ground-temperature summaries (Max / Min / Avg per 24 h).
